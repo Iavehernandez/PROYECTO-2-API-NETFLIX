@@ -1,0 +1,65 @@
+html, p, body {
+  margin: 0;
+  font-family: "arial", sans-serif;
+}
+
+header {
+  background-color: rgb(0, 0, 0);
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+header img {
+  width: 150px;
+  cursor: pointer;
+}
+header a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 100;
+  padding: 10px;
+}
+header input {
+  padding: 7px;
+  width: 300px;
+  margin-left: 30px;
+  background-color: rgb(0, 0, 0);
+  border: 1.3px solid white;
+  color: white;
+}
+header input:focus {
+  outline: 1.75px solid #fff;
+}
+
+body {
+  background-color: rgb(0, 0, 0);
+}
+
+#peliculas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 10px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.img-peliculas {
+  width: 210px;
+  height: 295px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.img-peliculas:hover {
+  outline: 3px solid white;
+}
+
+.img-peliculas:hover {
+  transform: translateY(-10px);
+  transition: transform 0.4s ease-in-out;
+}
+
+.image-container {
+  flex-shrink: 0;
+}/*# sourceMappingURL=main.css.map */

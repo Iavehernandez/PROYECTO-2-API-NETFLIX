@@ -1,0 +1,68 @@
+html, p, body{
+    margin: 0;
+    font-family: 'arial', sans-serif;;
+}
+header{
+    background-color: $colorBlack;
+    padding: 20px ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    img{
+        width: 150px;
+        cursor: pointer;;
+    }
+
+    a{
+        color: $colorWhite;
+       
+        text-decoration: none;
+        font-weight: 100;
+         padding: 10px;
+    }
+
+    input{
+        padding: 7px;
+        width: 300px;
+        margin-left: 30px;
+        background-color: $colorBlack;
+        border: 1.30px solid white;
+        color: white;
+        &:focus{
+            outline: 1.75px solid #fff;
+          }
+    }
+}
+body{
+    background-color: $colorBlack;
+}
+
+#peliculas-grid{
+    display: grid;
+    grid-template-columns: repeat( auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    padding: 10px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.img-peliculas{
+    width: 210px;
+    height: 295px;
+    border-radius: 10px;
+    cursor: pointer;
+
+    &:hover{
+        outline: 3px solid white;
+    }
+}
+.img-peliculas:hover{
+    transform: translateY(-10px);
+    transition: transform 0.4s ease-in-out;
+   
+}
+.image-container{
+    flex-shrink: 0;
+}
+
